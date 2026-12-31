@@ -3,3 +3,4 @@ def evenodd (num):
         print("even")
     else:
         print("odd")
+        
